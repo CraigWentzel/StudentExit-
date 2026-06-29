@@ -1,0 +1,6 @@
+@StudentExit_HostAddress = http://localhost:5036
+
+GET {{StudentExit_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
